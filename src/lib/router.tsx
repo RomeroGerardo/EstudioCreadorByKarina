@@ -6,6 +6,7 @@ import CartPage from '@/pages/CartPage'
 import CheckoutPage from '@/pages/CheckoutPage'
 import SuccessPage from '@/pages/SuccessPage'
 import FailurePage from '@/pages/FailurePage'
+import NotFoundPage from '@/pages/NotFoundPage'
 
 export const router = createBrowserRouter([
     {
@@ -18,6 +19,7 @@ export const router = createBrowserRouter([
             { path: 'checkout', element: <CheckoutPage /> },
             { path: 'exito', element: <SuccessPage /> },
             { path: 'fallo', element: <FailurePage /> },
+            { path: '*', element: <NotFoundPage /> },
         ],
     },
 ])
