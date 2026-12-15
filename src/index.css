@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: #fffaf8;
+    --color-foreground: #1c1216;
+    --color-primary: #be185d;
+    --color-primary-foreground: #ffffff;
+    --color-card: #ffffff;
+    --color-card-foreground: #1c1216;
+    --color-muted: #6b5560;
+    --color-border: #f3d7e3;
+    --color-kary-50: #fdf2f8;
+    --color-kary-100: #fce7f3;
+    --color-kary-500: #ec4899;
+    --color-kary-600: #db2777;
+    --color-kary-700: #be185d;
+    --color-kary-900: #831843;
+    --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Fraunces", Georgia, serif;
+    --radius-xl: 1.25rem;
+    --radius-lg: 0.9rem;
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-background text-foreground font-sans antialiased;
+    }
+
+    h1,
+    h2,
+    h3 {
+        font-family: var(--font-display);
+    }
+}
+
+.text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-kary-900 via-kary-600 to-kary-500;
+}
+
+.hero-glow {
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(219, 39, 119, 0.22) 0%, rgba(255, 250, 248, 0) 70%);
+    pointer-events: none;
+}
+
+.glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/70 shadow-lg;
+}
